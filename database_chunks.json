@@ -1,0 +1,90 @@
+[
+    {
+        "chunk_id": 1,
+        "text": "Enterprise HR & Operations MySQL 8+ | Original SQL script | Fictional demo data 1 -- Fictional demo data; MySQL 8+. Run once on a new database. 2 CREATE DATABASE IF NOT EXISTS nexatech_enterprise; 3 USE nexatech_enterprise;"
+    },
+    {
+        "chunk_id": 2,
+        "text": "4 CREATE TABLE departments (department_id INT PRIMARY KEY, department_name VARCHAR(60) UNIQUE NOT NULL); 5 CREATE TABLE employees ( 6  employee_id INT PRIMARY KEY, employee_name VARCHAR(100) NOT NULL, 7  email VARCHAR(120) UNIQUE NOT NULL, department_id INT NOT NULL, 8  designation VARCHAR(80) NOT NULL, joining_date DATE NOT NULL,"
+    },
+    {
+        "chunk_id": 3,
+        "text": "9  employment_status ENUM('Probation','Confirmed','Exited') NOT NULL, 10  manager_id INT NULL, 11  FOREIGN KEY(department_id) REFERENCES departments(department_id), 12  FOREIGN KEY(manager_id) REFERENCES employees(employee_id)); 13 CREATE TABLE attendance ("
+    },
+    {
+        "chunk_id": 4,
+        "text": "14  attendance_id INT AUTO_INCREMENT PRIMARY KEY, employee_id INT NOT NULL, 15  attendance_date DATE NOT NULL, check_in TIME, check_out TIME, 16  status ENUM('Present','Late','Absent','Leave','WFH') NOT NULL, 17  UNIQUE(employee_id,attendance_date), FOREIGN KEY(employee_id) REFERENCES employees(employee_id)); 18 CREATE TABLE leave_balance ("
+    },
+    {
+        "chunk_id": 5,
+        "text": "19  employee_id INT NOT NULL, leave_year INT NOT NULL, 20  casual_remaining DECIMAL(5,1) NOT NULL, sick_remaining DECIMAL(5,1) NOT NULL, 21  earned_remaining DECIMAL(5,1) NOT NULL, 22  PRIMARY KEY(employee_id,leave_year), FOREIGN KEY(employee_id) REFERENCES employees(employee_id), 23  CHECK(casual_remaining>=0 AND sick_remaining>=0 AND earned_remaining>=0));"
+    },
+    {
+        "chunk_id": 6,
+        "text": "24 CREATE TABLE leave_requests ( 25  request_id INT AUTO_INCREMENT PRIMARY KEY, employee_id INT NOT NULL, 26  leave_type ENUM('Casual','Sick','Earned') NOT NULL, start_date DATE NOT NULL, end_date DATE NOT NULL, 27  reason VARCHAR(255), status ENUM('Pending','Approved','Rejected') DEFAULT 'Pending', 28  approver_id INT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,"
+    },
+    {
+        "chunk_id": 7,
+        "text": "29  FOREIGN KEY(employee_id) REFERENCES employees(employee_id), FOREIGN KEY(approver_id) REFERENCES employees(employee_id), CHECK(end_date>=start_date)); 30 CREATE TABLE salary_records ( 31  salary_id INT AUTO_INCREMENT PRIMARY KEY, employee_id INT NOT NULL, salary_month DATE NOT NULL, 32  gross_salary DECIMAL(12,2) NOT NULL, deductions DECIMAL(12,2) NOT NULL DEFAULT 0,"
+    },
+    {
+        "chunk_id": 8,
+        "text": "33  net_salary DECIMAL(12,2) GENERATED ALWAYS AS (gross_salary-deductions) STORED, 34  payment_status ENUM('Pending','Paid') NOT NULL, payment_date DATE, 35  UNIQUE(employee_id,salary_month), FOREIGN KEY(employee_id) REFERENCES employees(employee_id), CHECK(gross_salary>=deductions AND deductions>=0)); 36 CREATE TABLE performance_reviews ("
+    },
+    {
+        "chunk_id": 9,
+        "text": "37  review_id INT AUTO_INCREMENT PRIMARY KEY, employee_id INT NOT NULL, review_date DATE NOT NULL, SQL source  long lines wrapped for readability 1 / 3 Enterprise HR & Operations MySQL 8+ | Original SQL script | Fictional demo data 38  rating DECIMAL(2,1) NOT NULL, feedback VARCHAR(255), reviewer_id INT NOT NULL,"
+    },
+    {
+        "chunk_id": 10,
+        "text": "39  FOREIGN KEY(employee_id) REFERENCES employees(employee_id), FOREIGN KEY(reviewer_id) REFERENCES employees(employee_id), CHECK(rating BETWEEN 1 AND 5)); 40 CREATE TABLE wfh_requests ( 41  request_id INT AUTO_INCREMENT PRIMARY KEY, employee_id INT NOT NULL, wfh_date DATE NOT NULL, 42  reason VARCHAR(255), status ENUM('Pending','Approved','Rejected') DEFAULT 'Pending', approver_id INT NULL,"
+    },
+    {
+        "chunk_id": 11,
+        "text": "43  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, UNIQUE(employee_id,wfh_date), 44  FOREIGN KEY(employee_id) REFERENCES employees(employee_id), FOREIGN KEY(approver_id) REFERENCES employees(employee_id)); 45 CREATE TABLE holidays (holiday_date DATE PRIMARY KEY, holiday_name VARCHAR(100) NOT NULL); 46 INSERT INTO departments VALUES (1,'Engineering'),(2,'HR'),(3,'IT'),(4,'Finance'),(5,'Sales'),(6,'Administration'); 47 INSERT INTO employees VALUES"
+    },
+    {
+        "chunk_id": 12,
+        "text": "48 (6,'Vikram Rao','vikram@example.com',1,'Engineering Manager','2023-01-09','Confirmed',NULL), 49 (7,'Anita Das','anita@example.com',2,'HR Manager','2023-04-10','Confirmed',NULL), 50 (8,'Karan Mehta','karan@example.com',3,'IT Manager','2023-07-03','Confirmed',NULL), 51 (9,'Meera Joshi','meera@example.com',4,'Finance Manager','2024-01-08','Confirmed',NULL), 52 (10,'Sanjay Patel','sanjay@example.com',6,'Administration Manager','2024-02-12','Confirmed',NULL);"
+    },
+    {
+        "chunk_id": 13,
+        "text": "53 INSERT INTO employees VALUES 54 (1,'Rahul Sharma','rahul@example.com',1,'Software Engineer','2025-01-06','Confirmed',6), 55 (2,'Priya Verma','priya@example.com',2,'HR Executive','2025-02-10','Confirmed',7), 56 (3,'Aman Singh','aman@example.com',3,'IT Engineer','2025-03-03','Confirmed',8), 57 (4,'Neha Gupta','neha@example.com',4,'Finance Analyst','2025-04-07','Confirmed',9),"
+    },
+    {
+        "chunk_id": 14,
+        "text": "58 (5,'Rohit Kumar','rohit@example.com',1,'AI Engineer','2025-05-05','Confirmed',6), 59 (11,'Isha Roy','isha@example.com',6,'Operations Executive','2026-10-05','Probation',10); 60 INSERT INTO attendance(employee_id,attendance_date,check_in,check_out,status) VALUES 61 (1,'2026-11-30','09:25','18:30','Present'),(2,'2026-11-30','09:50','18:35','Late'),(3,'2026-11-30','09:30','18:30','WFH'),(4, '2026-11-30',NULL,NULL,'Leave'),(5,'2026-11-30','09:40','18:30','Present'),(11,'2026-11-30','09:30','18:30','Present'),"
+    },
+    {
+        "chunk_id": 15,
+        "text": "62 (1,'2026-12-01','09:48','18:40','Late'),(2,'2026-12-01','09:28','18:30','Present'),(3,'2026-12-01','09:25','18:30','Present') ,(4,'2026-12-01',NULL,NULL,'Absent'),(5,'2026-12-01','09:30','18:30','Present'),(11,'2026-12-01','09:35','18:30','Present'); 63 INSERT INTO leave_balance VALUES (1,2026,5,4,8),(2,2026,4,5,6),(3,2026,5,5,6),(4,2026,3,5,8),(5,2026,8,6,10),(6,2026,7,6,10), (7,2026,6,7,9),(8,2026,5,8,8),(9,2026,7,7,9),(10,2026,8,5,10),(11,2026,2,2,3); 64 INSERT INTO leave_requests(employee_id,leave_type,start_date,end_date,reason,status,approver_id,created_at) VALUES"
+    },
+    {
+        "chunk_id": 16,
+        "text": "65 (1,'Casual','2026-12-08','2026-12-08','Personal work','Pending',NULL,'2026-12-03 10:00:00'),(4,'Sick','2026-11-30','2026-11-30','Illness','Approved',9,'2026-11-30 08:00:00'),(5,'Earned','2026-12-21','2026-12-23','Vacation','Pending',NULL,'2026-12-03 11:00:00'); 66 INSERT INTO salary_records(employee_id,salary_month,gross_salary,deductions,payment_status,payment_date) VALUES 67 (1,'2026-11-01',45000,2500,'Paid','2026-11-30'),(2,'2026-11-01',35000,1800,'Paid','2026-11-30'),(3,'2026-11-01',50000,2800,'P"
+    },
+    {
+        "chunk_id": 17,
+        "text": "aid','2026-11-30'),(4,'2026-11-01',40000,2200,'Paid','2026-11-30'),(5,'2026-11-01',55000,3000,'Pending',NULL),(11,'2026-11-01 ',30000,1500,'Paid','2026-11-30'); 68 INSERT INTO performance_reviews(employee_id,review_date,rating,feedback,reviewer_id) VALUES (1,'2026-06-30',4.2,'Good SQL source  long lines wrapped for readability 2 / 3 Enterprise HR & Operations"
+    },
+    {
+        "chunk_id": 18,
+        "text": "MySQL 8+ | Original SQL script | Fictional demo data delivery and teamwork',6),(2,'2026-06-30',4.0,'Strong employee support',7),(3,'2026-06-30',4.5,'Excellent incident response',8),(4,'2026-06-30',4.1,'Accurate reporting',9),(5,'2026-06-30',4.6,'Strong model development',6); 69 INSERT INTO wfh_requests(employee_id,wfh_date,reason,status,approver_id,created_at) VALUES (3,'2026-11-30','Remote maintenance','Approved',8,'2026-11-26 10:00:00'),(1,'2026-12-07','Focused work','Pending',NULL,'2026-12-03 10:00:00');"
+    },
+    {
+        "chunk_id": 19,
+        "text": "70 -- Illustrative company calendar, not an official holiday list. 71 INSERT INTO holidays VALUES ('2026-01-26','Republic Day'),('2026-10-02','Gandhi Jayanti'),('2026-12-25','Christmas'); 72 -- Example read queries: use authenticated employee ID in application, not user-supplied ID. 73 SET @employee_id = 1; 74 SELECT e.employee_id,e.employee_name,d.department_name,e.designation,e.joining_date,e.employment_status FROM employees e JOIN"
+    },
+    {
+        "chunk_id": 20,
+        "text": "departments d USING(department_id) WHERE e.employee_id=@employee_id; 75 SELECT *, casual_remaining+sick_remaining+earned_remaining AS total_remaining FROM leave_balance WHERE employee_id=@employee_id AND leave_year=2026; 76 SELECT * FROM attendance WHERE employee_id=@employee_id AND attendance_date BETWEEN '2026-11-01' AND '2026-12-31'; 77 SELECT * FROM leave_requests WHERE employee_id=@employee_id;"
+    },
+    {
+        "chunk_id": 21,
+        "text": "78 SELECT * FROM wfh_requests WHERE employee_id=@employee_id; 79 SELECT salary_month,gross_salary,deductions,net_salary,payment_status,payment_date FROM salary_records WHERE employee_id=@employee_id; 80 SELECT * FROM performance_reviews WHERE employee_id=@employee_id; 81 SELECT * FROM holidays WHERE holiday_date>='2026-12-03' ORDER BY holiday_date;"
+    },
+    {
+        "chunk_id": 22,
+        "text": "82 -- Writes must follow authenticated confirmation and policy validation in the application. 83 -- INSERT INTO leave_requests(employee_id,leave_type,start_date,end_date,reason) VALUES (@employee_id,'Casual','2026-12-10','2026-12-10','Personal work'); 84 -- INSERT INTO wfh_requests(employee_id,wfh_date,reason) VALUES (@employee_id,'2026-12-09','Focused work'); SQL source  long lines wrapped for readability 3 / 3"
+    }
+]

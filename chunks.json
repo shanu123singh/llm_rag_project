@@ -1,0 +1,238 @@
+[
+    {
+        "chunk_id": 1,
+        "text": "Sample policy handbook | Not an actual employer policy 1 NEXATECH SOLUTIONS / EMPLOYEE HANDBOOK"
+    },
+    {
+        "chunk_id": 2,
+        "text": "Company and workplace Version 1.0 | 3 December 2026 | Fictional development and testing data"
+    },
+    {
+        "chunk_id": 3,
+        "text": "GEN-01 | Company overview NexaTech Solutions Pvt. Ltd. is a fictional Bengaluru-based technology company providing software"
+    },
+    {
+        "chunk_id": 4,
+        "text": "development, AI solutions and IT consulting. This handbook applies to its simulated full-time employees. HR owns the handbook; department managers administer operational approvals."
+    },
+    {
+        "chunk_id": 5,
+        "text": "GEN-02 | Departments Engineering develops products; IT manages infrastructure and access; HR manages employee records,"
+    },
+    {
+        "chunk_id": 6,
+        "text": "recruitment and leave; Finance manages payroll and reimbursements; Sales manages customer relationships; Administration manages facilities and assets."
+    },
+    {
+        "chunk_id": 7,
+        "text": "ATT-01 | Working hours The standard working week is Monday through Friday, 9:30 AM to 6:30 PM IST, including a one-hour"
+    },
+    {
+        "chunk_id": 8,
+        "text": "lunch break. Saturday and Sunday are weekly holidays. Employees must record check-in and check-out using the attendance portal."
+    },
+    {
+        "chunk_id": 9,
+        "text": "ATT-02 | Late arrival and corrections A 15-minute grace period applies to check-in. Arrival after 9:45 AM is marked late. Employees should"
+    },
+    {
+        "chunk_id": 10,
+        "text": "submit missing-punch corrections within two working days with a reason. The reporting manager must approve corrections before HR updates attendance."
+    },
+    {
+        "chunk_id": 11,
+        "text": "WFH-01 | Remote work Employees may request up to two work-from-home days per week, subject to manager approval. Submit"
+    },
+    {
+        "chunk_id": 12,
+        "text": "requests at least one working day in advance. Remote employees must remain available during working hours and use approved company systems."
+    },
+    {
+        "chunk_id": 13,
+        "text": "HOL-01 | Holidays The company publishes an annual holiday calendar through HR. Public holidays listed in that calendar are"
+    },
+    {
+        "chunk_id": 14,
+        "text": "paid days off. Employees should consult the current calendar for exact holiday dates; this handbook does not specify those dates."
+    },
+    {
+        "chunk_id": 15,
+        "text": "Sample policy handbook | Not an actual employer policy 2 NEXATECH SOLUTIONS / EMPLOYEE HANDBOOK"
+    },
+    {
+        "chunk_id": 16,
+        "text": "Leave and payroll Version 1.0 | 3 December 2026 | Fictional development and testing data"
+    },
+    {
+        "chunk_id": 17,
+        "text": "LEV-01 | Annual leave entitlement Full-time employees receive 12 casual leave days, 10 sick leave days and 15 earned leave days per"
+    },
+    {
+        "chunk_id": 18,
+        "text": "completed calendar year, subject to prorating for midyear joining. Actual available balances are maintained in the HR database."
+    },
+    {
+        "chunk_id": 19,
+        "text": "LEV-02 | Leave requests Casual leave should be requested at least two working days in advance. Earned leave of five or more"
+    },
+    {
+        "chunk_id": 20,
+        "text": "consecutive working days should be requested at least seven working days in advance. For unexpected illness, notify the manager as soon as possible and submit the request on return. Leave is not approved"
+    },
+    {
+        "chunk_id": 21,
+        "text": "until the manager confirms it. LEV-03 | Carry forward and medical leave"
+    },
+    {
+        "chunk_id": 22,
+        "text": "Up to 10 unused earned leave days may be carried into the next calendar year. Unused casual and sick leave expire at year end. A medical certificate may be requested for sick leave exceeding three"
+    },
+    {
+        "chunk_id": 23,
+        "text": "consecutive working days. Additional statutory leave is administered by HR under applicable requirements."
+    },
+    {
+        "chunk_id": 24,
+        "text": "PAY-01 | Salary and payslips Monthly salaries are scheduled for the last working day of each month. Payslips are available in the"
+    },
+    {
+        "chunk_id": 25,
+        "text": "employee portal within two working days of payment. Individual salary amounts and payment status must be obtained from authorized payroll records, not inferred from this handbook."
+    },
+    {
+        "chunk_id": 26,
+        "text": "PAY-02 | Reimbursements Approved business expenses must be submitted with receipts within 15 calendar days of the expense."
+    },
+    {
+        "chunk_id": 27,
+        "text": "The manager and Finance review claims. Approved claims are normally processed within 10 working days. Personal expenses are not reimbursable."
+    },
+    {
+        "chunk_id": 28,
+        "text": "HR-01 | Probation The standard probation period is six months. HR and the reporting manager review performance,"
+    },
+    {
+        "chunk_id": 29,
+        "text": "attendance and conduct before issuing written confirmation. Confirmation and salary increments are separate decisions; neither is automatic."
+    },
+    {
+        "chunk_id": 30,
+        "text": "Sample policy handbook | Not an actual employer policy 3 NEXATECH SOLUTIONS / EMPLOYEE HANDBOOK"
+    },
+    {
+        "chunk_id": 31,
+        "text": "IT, security and employee services Version 1.0 | 3 December 2026 | Fictional development and testing data"
+    },
+    {
+        "chunk_id": 32,
+        "text": "IT-01 | Technical support Employees should raise a ticket for laptop issues, software installation, network problems or account"
+    },
+    {
+        "chunk_id": 33,
+        "text": "access. Critical incidents that prevent business operations have a target initial response of one business hour; normal issues have a target of one working day. These are response targets, not guaranteed"
+    },
+    {
+        "chunk_id": 34,
+        "text": "resolution times. SEC-01 | Access and security"
+    },
+    {
+        "chunk_id": 35,
+        "text": "Use company-approved devices, strong unique passwords and multi-factor authentication. Never share credentials. Report suspected phishing or lost devices to IT immediately. Access to internal systems"
+    },
+    {
+        "chunk_id": 36,
+        "text": "requires manager approval and is limited to job responsibilities. SEC-02 | Data confidentiality"
+    },
+    {
+        "chunk_id": 37,
+        "text": "Employee salary, personal records and customer information are confidential. Employees may access their own records; HR and Finance may access records within their authorized duties. Managers may"
+    },
+    {
+        "chunk_id": 38,
+        "text": "access approved team records only. Do not upload confidential information to unapproved external AI services."
+    },
+    {
+        "chunk_id": 39,
+        "text": "HR-02 | Benefits and learning Confirmed employees are eligible for the company group health insurance program, subject to plan terms."
+    },
+    {
+        "chunk_id": 40,
+        "text": "Employees may request a learning allowance of up to INR 10,000 per calendar year with manager and HR approval. Unused learning allowance does not carry forward."
+    },
+    {
+        "chunk_id": 41,
+        "text": "HR-03 | Performance review Formal performance reviews occur twice a year, in June and December. Managers assess agreed goals,"
+    },
+    {
+        "chunk_id": 42,
+        "text": "quality of work, collaboration and professional development. Promotions and increments require management approval."
+    },
+    {
+        "chunk_id": 43,
+        "text": "HR-04 | Resignation and exit The standard notice period is 30 calendar days during probation and 60 calendar days after confirmation,"
+    },
+    {
+        "chunk_id": 44,
+        "text": "subject to the employment agreement. Employees must complete handover and return company assets. HR coordinates clearance and final settlement under applicable requirements."
+    },
+    {
+        "chunk_id": 45,
+        "text": "Sample policy handbook | Not an actual employer policy 4 NEXATECH SOLUTIONS / EMPLOYEE HANDBOOK"
+    },
+    {
+        "chunk_id": 46,
+        "text": "Operations and approval workflows Version 1.0 | 3 December 2026 | Fictional development and testing data"
+    },
+    {
+        "chunk_id": 47,
+        "text": "OPS-01 | HR service requests For employment letters, record corrections and policy clarifications, submit an HR request through the"
+    },
+    {
+        "chunk_id": 48,
+        "text": "employee portal. HR targets an initial response within two working days. Sensitive grievances must be handled privately by HR."
+    },
+    {
+        "chunk_id": 49,
+        "text": "OPS-02 | Equipment and purchases Employees may request laptops, accessories or software licenses through IT. The reporting manager"
+    },
+    {
+        "chunk_id": 50,
+        "text": "approves business need and Finance approves expenditure. Requests must not be treated as fulfilled until the asset or license is issued."
+    },
+    {
+        "chunk_id": 51,
+        "text": "OPS-03 | Travel and meetings Business travel requires manager approval before booking. Finance reviews estimated expenses."
+    },
+    {
+        "chunk_id": 52,
+        "text": "Employees may reserve available meeting rooms through the company calendar. A reservation is confirmed only when the calendar system returns a successful booking."
+    },
+    {
+        "chunk_id": 53,
+        "text": "OPS-04 | Request lifecycle Requests begin in Pending status and may move to Approved, Rejected, In Progress or Completed as"
+    },
+    {
+        "chunk_id": 54,
+        "text": "appropriate. The system records request ID, employee ID, timestamp, approver and status. Employees may view their own requests. Approval and execution require authorized personnel or systems."
+    },
+    {
+        "chunk_id": 55,
+        "text": "OPS-05 | Enterprise assistant boundaries The assistant may explain handbook policies, retrieve authorized employee information and prepare"
+    },
+    {
+        "chunk_id": 56,
+        "text": "service requests. It must verify identity and permissions before retrieving private records. Before submitting a request or sending a message, it must present the proposed action and obtain confirmation. It"
+    },
+    {
+        "chunk_id": 57,
+        "text": "must never claim an action succeeded without a successful tool result. OPS-06 | Missing information and escalation"
+    },
+    {
+        "chunk_id": 58,
+        "text": "If the handbook does not answer a question, the assistant should say that the information is unavailable and direct the employee to HR, IT or Finance as appropriate. For personal leave balances, attendance,"
+    },
+    {
+        "chunk_id": 59,
+        "text": "payroll and ticket status, query the authorized operational system. Cite the policy ID when answering handbook questions."
+    }
+]
